@@ -35,9 +35,13 @@ export default function Home() {
                   Schedule a demo
                 </a>
               </div>
-              <p className="text-sm text-gray-500">
-                Backed by Y Combinator
-              </p>
+              <div className="flex items-center space-x-3">
+                <span className="text-lg text-gray-600">Backed by</span>
+                <div className="flex items-center space-x-2 rounded-md bg-orange-500 px-3 py-2">
+                  <span className="text-xl font-bold text-white">Y</span>
+                  <span className="text-lg font-semibold text-white">Combinator</span>
+                </div>
+              </div>
             </div>
 
             {/* Right side - Mock interface matching FurtherAI */}
